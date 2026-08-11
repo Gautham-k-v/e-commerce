@@ -1,16 +1,96 @@
-# React + Vite
+# 🛒 MERN Stack E-Commerce Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A full-stack e-commerce web application built using the MERN stack.
 
-Currently, two official plugins are available:
+##  Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Demo](YOUR_DEPLOYED_LINK)
 
-## React Compiler
+## 📌 Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project is a full-stack e-commerce platform where users can browse
+products, view product details, add products to their cart, and place orders.
 
-## Expanding the Oxlint configuration
+The project is being developed using the MERN stack with React and Vite
+for the frontend and Node.js/Express.js for the backend.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+##  Features
+
+### 👤 User Features
+
+- User registration and login
+- User authentication
+- Browse products
+- Search and filter products
+- View product details
+- Add products to cart
+- Update cart quantities
+- Remove products from cart
+- Checkout
+- Place orders
+- View order history
+
+### 🔐 Admin Features
+
+- Admin authentication
+- Add products
+- Edit products
+- Delete products
+- Manage product inventory
+- View users
+- Manage customer orders
+- Update order status
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+- React.js
+- Vite
+- React Router
+- Bootstrap / CSS
+- Axios
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT
+- bcrypt
+
+### Other Services
+
+- MongoDB Atlas
+- Payment Gateway
+- Cloudinary
+
+## 🏗️ Project Structure
+
+```text
+ecommerce-fullstack/
+│
+├── client/
+│   ├── public/
+│   └── src/
+│       ├── assets/
+│       ├── components/
+│       ├── pages/
+│       ├── hooks/
+│       ├── context/
+│       ├── services/
+│       ├── App.jsx
+│       └── main.jsx
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── utils/
+│   └── server.js
+│
+├── .gitignore
+└── README.md
